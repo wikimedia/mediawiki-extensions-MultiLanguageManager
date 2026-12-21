@@ -1,11 +1,35 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"multilanguagemanager": "کئی زبان منتظم",
+	"mlm-desc": "ہک MediaWiki وچ کئی زباناں سنبھالݨ کیتے MediaWiki ایکسٹینشن۔",
+	"action-language": "MultiLanguageManager انٹرفیس ورت کے ترجمے رلاؤ، سودھو تے مٹاؤ",
+	"mlm-error-title-invalid": "غلط صفحہ ناں",
 	"mlm-error-title-notexists": "ورقہ\"$1\" موجود کائنی",
+	"mlm-error-title-istalkpage": "\"$1\"۔ ڳالھ صفحیاں دا ترجمہ کائنی کیتا ونڄ سڳدا",
+	"mlm-error-title-nsnotallowed": "\"$1\"۔ ترجمے کیتے غلط ناں اسپیس",
+	"mlm-error-title-isalreadytranslation": "صفحہ \"$1\" پہلے توں ترجمہ ہے",
+	"mlm-error-title-isalreadysource": "صفحہ \"$1\" پہلے توں ماخذ ہے",
+	"mlm-error-title-isnottranslation": "صفحہ \"$1\" ترجمہ کائنی",
 	"mlm-error-lang-invalid": "غلط زبان",
+	"mlm-error-lang-notallowed": "زبان \"$1\" ترجمے کیتے اجازت کائنی",
+	"mlm-error-lang-alreadytraslated": "زبان \"$1\" کیتے پہلے توں ترجمہ موجود ہے",
+	"mlm-input-label-sourcetitle": "ماخذ صفحہ",
+	"mlm-input-label-translationtitles": "ترجمہ {{PLURAL:$1|صفحہ|صفحے}}",
+	"mlm-input-label-add": "ترجمہ شامل کرو",
 	"mlm-input-label-save": "بچاؤ",
-	"mlm-input-label-delete": "سارے ترجمے مٹاؤ"
+	"mlm-input-label-delete": "سارے ترجمے مٹاؤ",
+	"mlm-input-label-cancel": "منسوخ کرو",
+	"mlm-contentaction-label": "ترجمے سنبھالو",
+	"right-language": "MultiLanguageManager انٹرفیس ورت کے ترجمے شامل کرو، ترمیم کرو تے مٹاوو",
+	"apihelp-mlm-tasks-summary": "",
+	"apihelp-mlm-tasks-param-task": "اوہ کم جیڑھا چلاوݨا چاہیدے",
+	"apihelp-mlm-tasks-param-taskData": "کم کیتے من مانی ڈیٹا نال JSON سٹرنگ انکوڈ آبجیکٹ",
+	"apihelp-mlm-tasks-param-format": "نتیجے دی شکل",
+	"mlm-input-label-sourcetitle-section": "ایہناں دے ترجمے متعین کریندا ہے:",
+	"mlm-input-label-translationtitles-section": "اگلی زبان وچ:"
 }
