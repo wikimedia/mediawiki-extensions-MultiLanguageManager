@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Jeeputer"
+			"Jeeputer",
+			"LProfo"
 		]
 	},
 	"mlm-desc": "افزونهٔ مدیاویکی برای مدیریت چندین زبان در یک مدیاویکی.",
@@ -12,6 +13,6 @@
 	"mlm-input-label-delete": "حذف تمام ترجمه‌ها",
 	"mlm-input-label-cancel": "لغو",
 	"mlm-contentaction-label": "مدیریت ترجمه‌ها",
-	"apihelp-mlm-tasks-summary": "مدیریت وظایف ترجمه",
+	"apihelp-mlm-tasks-summary": "مدیریت وظیفه‌های ترجمه",
 	"apihelp-mlm-tasks-param-format": "قالب نتیجه"
 }
